@@ -10,5 +10,14 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Say Hello
-        run: echo "Hello! My first CI/CD workflow"
+      - name: Step 1
+        run: echo "Starting CI/CD pipeline"
+
+      - name: Step 2
+        run: echo "Checking project"
+
+      - name: Step 3
+        run: echo "Build completed"
+
+      - name: Step 4
+        run: echo "Pipeline successful"
